@@ -11,3 +11,9 @@ def health_check():
     return {
     "status": "ok"
            }
+@app.post("/api/v1/questions")
+def ask_questions(request: dict):
+    return {
+        "question": request["question"],
+        "answer": "isnt implemented yet"
+    }
