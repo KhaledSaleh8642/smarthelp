@@ -12,7 +12,8 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "pytest"
+    "pytest",
+    "httpx2"
 ]
 
 [build-system]
