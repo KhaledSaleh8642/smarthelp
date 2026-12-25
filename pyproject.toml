@@ -6,7 +6,8 @@ requires-python = ">=3.13,<3.15"
 
 dependencies = [
     "fastapi",
-    "uvicorn"
+    "uvicorn",
+    "pydantic"
 ]
 
 [project.optional-dependencies]
