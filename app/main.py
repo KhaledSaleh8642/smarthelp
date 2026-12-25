@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-
+from app.schemas import QuestionRequest, QuestionResponse
 app = FastAPI(
     title="SmartHelp API",
     description="AI-powered IT support assistant using RAG.",
@@ -11,9 +11,9 @@ def health_check():
     return {
     "status": "ok"
            }
-@app.post("/api/v1/questions")
-def ask_questions(request: dict):
-    return {
-        "question": request["question"],
-        "answer": "isnt implemented yet"
-    }
+@app.post("/api/v1/questions", response_model= QuestionResponse)
+def ask_questions(request: QuestionRequest):
+    return QuestionResponse(
+        question=request.question,
+        answer="isnt implemented yet"
+    )
