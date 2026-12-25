@@ -14,6 +14,6 @@ def health_check():
 @app.post("/api/v1/questions", response_model= QuestionResponse)
 def ask_questions(request: QuestionRequest):
     return QuestionResponse(
-        question= request.question,
-        answer= "isnt implemented yet"
+        question=request.question,
+        answer="isnt implemented yet"
     )
